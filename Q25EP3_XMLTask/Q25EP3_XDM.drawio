@@ -1,0 +1,604 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="xdm" name="Q25EP3_XDM">
+    <mxGraphModel dx="2356" dy="1230" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1420" pageHeight="1280" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="root" parent="1" style="ellipse;fontSize=13;fontStyle=1;strokeWidth=2;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Q25EP3_Webaruhaz" vertex="1">
+          <mxGeometry height="44" width="170" x="10" y="593" as="geometry" />
+        </mxCell>
+        <mxCell id="vasarlo_bg" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="" vertex="1">
+          <mxGeometry height="44" width="100" x="247" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="vasarlo" parent="1" style="ellipse;fontSize=13;fontStyle=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Vasarlo" vertex="1">
+          <mxGeometry height="44" width="100" x="239.5" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="vasarlo_nev" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Nev" vertex="1">
+          <mxGeometry height="44" width="100" x="390" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="vasarlo_email" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Email" vertex="1">
+          <mxGeometry height="44" width="100" x="512" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="vasarlo_telefon" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Telefon" vertex="1">
+          <mxGeometry height="44" width="100" x="634" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="vasarlo_cim" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Cim" vertex="1">
+          <mxGeometry height="44" width="100" x="756" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="vasarlo_kedvezmeny_bg" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="" vertex="1">
+          <mxGeometry height="44" width="124" x="885" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="vasarlo_kedvezmeny" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Kedvezmeny" vertex="1">
+          <mxGeometry height="44" width="124" x="878" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="vasarlo_@vasarloID" parent="1" style="rhombus;fontSize=12;fontStyle=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="vasarloID" vertex="1">
+          <mxGeometry height="44" width="115" x="1112.5" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="rendeles_bg" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="" vertex="1">
+          <mxGeometry height="44" width="106" x="244" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="rendeles" parent="1" style="ellipse;fontSize=13;fontStyle=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Rendeles" vertex="1">
+          <mxGeometry height="44" width="106" x="237" y="328" as="geometry" />
+        </mxCell>
+        <mxCell id="rendeles_datum" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Datum" vertex="1">
+          <mxGeometry height="44" width="100" x="390" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="rendeles_fizetesmodja" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="FizetesModja" vertex="1">
+          <mxGeometry height="44" width="142" x="512" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="rendeles_szallitasmodja" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="SzallitasModja" vertex="1">
+          <mxGeometry height="44" width="160" x="676" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="rendeles_allapot" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Allapot" vertex="1">
+          <mxGeometry height="44" width="100" x="858" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="rendeles_@vasarloID" parent="1" style="rhombus;fontSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="vasarloID" vertex="1">
+          <mxGeometry height="44" width="115" x="1112.5" y="296" as="geometry" />
+        </mxCell>
+        <mxCell id="rendeles_@rendelesID" parent="1" style="rhombus;fontSize=12;fontStyle=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="rendelesID" vertex="1">
+          <mxGeometry height="44" width="124" x="1108" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="szamla_bg" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="" vertex="1">
+          <mxGeometry height="44" width="100" x="247" y="494" as="geometry" />
+        </mxCell>
+        <mxCell id="szamla" parent="1" style="ellipse;fontSize=13;fontStyle=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Szamla" vertex="1">
+          <mxGeometry height="44" width="100" x="240" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="szamla_kiallitasdatum" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="KiallitasDatum" vertex="1">
+          <mxGeometry height="44" width="160" x="390" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="szamla_vegosszeg" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Vegosszeg" vertex="1">
+          <mxGeometry height="44" width="115" x="572" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="szamla_fizetesihatarido" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="FizetesiHatarido" vertex="1">
+          <mxGeometry height="44" width="178" x="709" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="szamla_@rendelesID" parent="1" style="rhombus;fontSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="rendelesID" vertex="1">
+          <mxGeometry height="44" width="124" x="1108" y="456" as="geometry" />
+        </mxCell>
+        <mxCell id="szamla_@szamlaID" parent="1" style="rhombus;fontSize=12;fontStyle=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="szamlaID" vertex="1">
+          <mxGeometry height="44" width="106" x="1117" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="tartalmaz_bg" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="" vertex="1">
+          <mxGeometry height="44" width="115" x="239.5" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="tartalmaz" parent="1" style="ellipse;fontSize=13;fontStyle=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Tartalmaz" vertex="1">
+          <mxGeometry height="44" width="115" x="232.5" y="638" as="geometry" />
+        </mxCell>
+        <mxCell id="tartalmaz_egysegar" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="EgysegAr" vertex="1">
+          <mxGeometry height="44" width="106" x="390" y="723" as="geometry" />
+        </mxCell>
+        <mxCell id="tartalmaz_mennyiseg" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Mennyiseg" vertex="1">
+          <mxGeometry height="44" width="115" x="518" y="723" as="geometry" />
+        </mxCell>
+        <mxCell id="tartalmaz_@rendelesID" parent="1" style="rhombus;fontSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="rendelesID" vertex="1">
+          <mxGeometry height="44" width="124" x="1108" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="tartalmaz_@termekID" parent="1" style="rhombus;fontSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="termekID" vertex="1">
+          <mxGeometry height="44" width="106" x="1117" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="termek_bg" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="" vertex="1">
+          <mxGeometry height="44" width="100" x="247" y="804" as="geometry" />
+        </mxCell>
+        <mxCell id="termek" parent="1" style="ellipse;fontSize=13;fontStyle=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Termek" vertex="1">
+          <mxGeometry height="44" width="100" x="240" y="798" as="geometry" />
+        </mxCell>
+        <mxCell id="termek_tnev" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="TNev" vertex="1">
+          <mxGeometry height="44" width="100" x="390" y="883" as="geometry" />
+        </mxCell>
+        <mxCell id="termek_leiras" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Leiras" vertex="1">
+          <mxGeometry height="44" width="100" x="512" y="883" as="geometry" />
+        </mxCell>
+        <mxCell id="termek_ar" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Ar" vertex="1">
+          <mxGeometry height="44" width="100" x="634" y="883" as="geometry" />
+        </mxCell>
+        <mxCell id="termek_raktarondb" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="RaktaronDB" vertex="1">
+          <mxGeometry height="44" width="124" x="756" y="883" as="geometry" />
+        </mxCell>
+        <mxCell id="termek_@termekID" parent="1" style="rhombus;fontSize=12;fontStyle=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="termekID" vertex="1">
+          <mxGeometry height="44" width="106" x="1117" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="termek_@szallitoID" parent="1" style="rhombus;fontSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="szallitoID" vertex="1">
+          <mxGeometry height="44" width="124" x="1108" y="798" as="geometry" />
+        </mxCell>
+        <mxCell id="termek_@kategoriaID" parent="1" style="rhombus;fontSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="kategoriaID" vertex="1">
+          <mxGeometry height="44" width="133" x="1103.5" y="856" as="geometry" />
+        </mxCell>
+        <mxCell id="kategoria_bg" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="" vertex="1">
+          <mxGeometry height="44" width="115" x="239.5" y="974" as="geometry" />
+        </mxCell>
+        <mxCell id="kategoria" parent="1" style="ellipse;fontSize=13;fontStyle=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Kategoria" vertex="1">
+          <mxGeometry height="44" width="115" x="232.5" y="968" as="geometry" />
+        </mxCell>
+        <mxCell id="kategoria_nev" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Nev" vertex="1">
+          <mxGeometry height="44" width="100" x="390" y="1053" as="geometry" />
+        </mxCell>
+        <mxCell id="kategoria_leiras" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Leiras" vertex="1">
+          <mxGeometry height="44" width="100" x="512" y="1053" as="geometry" />
+        </mxCell>
+        <mxCell id="kategoria_aktiv" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Aktiv" vertex="1">
+          <mxGeometry height="44" width="100" x="634" y="1053" as="geometry" />
+        </mxCell>
+        <mxCell id="kategoria_@kategoriaID" parent="1" style="rhombus;fontSize=12;fontStyle=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="kategoriaID" vertex="1">
+          <mxGeometry height="44" width="133" x="1103.5" y="968" as="geometry" />
+        </mxCell>
+        <mxCell id="szallito_bg" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="" vertex="1">
+          <mxGeometry height="44" width="106" x="244" y="1124" as="geometry" />
+        </mxCell>
+        <mxCell id="szallito" parent="1" style="ellipse;fontSize=13;fontStyle=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Szallito" vertex="1">
+          <mxGeometry height="44" width="106" x="237" y="1118" as="geometry" />
+        </mxCell>
+        <mxCell id="szallito_sznev" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="SzNev" vertex="1">
+          <mxGeometry height="44" width="100" x="390" y="1203" as="geometry" />
+        </mxCell>
+        <mxCell id="szallito_telefonszam" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Telefonszam" vertex="1">
+          <mxGeometry height="44" width="133" x="512" y="1203" as="geometry" />
+        </mxCell>
+        <mxCell id="szallito_email" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Email" vertex="1">
+          <mxGeometry height="44" width="100" x="667" y="1203" as="geometry" />
+        </mxCell>
+        <mxCell id="szallito_szdij" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="SzDij" vertex="1">
+          <mxGeometry height="44" width="100" x="789" y="1203" as="geometry" />
+        </mxCell>
+        <mxCell id="szallito_szallitasterulete" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="SzallitasTerulete" vertex="1">
+          <mxGeometry height="44" width="187" x="911" y="1203" as="geometry" />
+        </mxCell>
+        <mxCell id="szallito_@szallitoID" parent="1" style="rhombus;fontSize=12;fontStyle=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="szallitoID" vertex="1">
+          <mxGeometry height="44" width="124" x="1108" y="1118" as="geometry" />
+        </mxCell>
+        <mxCell id="cim_iranyitoszam" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Iranyitoszam" vertex="1">
+          <mxGeometry height="44" width="142" x="547" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="cim_varos" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Varos" vertex="1">
+          <mxGeometry height="44" width="100" x="703" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="cim_utca" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Utca" vertex="1">
+          <mxGeometry height="44" width="100" x="838" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="cim_hazszam" parent="1" style="ellipse;fontSize=13;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontFamily=Helvetica;" value="Hazszam" vertex="1">
+          <mxGeometry height="44" width="100" x="973" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="root" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="vasarlo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="615" />
+              <mxPoint x="200" y="90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="vasarlo" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="vasarlo_nev">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="138" />
+              <mxPoint x="440" y="138" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="vasarlo" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="vasarlo_email">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="138" />
+              <mxPoint x="562" y="138" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="vasarlo" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="vasarlo_telefon">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="138" />
+              <mxPoint x="684" y="138" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="vasarlo" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="vasarlo_cim">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="138" />
+              <mxPoint x="806" y="138" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="vasarlo" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="vasarlo_kedvezmeny">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="138" />
+              <mxPoint x="940" y="138" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="vasarlo" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="vasarlo_@vasarloID">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="root" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="rendeles">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="615" />
+              <mxPoint x="200" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="rendeles" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="rendeles_datum">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="398" />
+              <mxPoint x="440" y="398" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="rendeles" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="rendeles_fizetesmodja">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="398" />
+              <mxPoint x="583" y="398" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="rendeles" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="rendeles_szallitasmodja">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="398" />
+              <mxPoint x="756" y="398" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="rendeles" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="rendeles_allapot">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="398" />
+              <mxPoint x="908" y="398" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="rendeles" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="rendeles_@vasarloID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="350" />
+              <mxPoint x="1060" y="318" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="rendeles" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="rendeles_@rendelesID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="350" />
+              <mxPoint x="1060" y="382" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="root" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szamla">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="615" />
+              <mxPoint x="200" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="szamla" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szamla_kiallitasdatum">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="558" />
+              <mxPoint x="470" y="558" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="szamla" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szamla_vegosszeg">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="558" />
+              <mxPoint x="629.5" y="558" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="szamla" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szamla_fizetesihatarido">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="558" />
+              <mxPoint x="798" y="558" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="szamla" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szamla_@rendelesID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="510" />
+              <mxPoint x="1060" y="478" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="szamla" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szamla_@szamlaID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="510" />
+              <mxPoint x="1060" y="542" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="root" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="tartalmaz">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="615" />
+              <mxPoint x="200" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="tartalmaz" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="tartalmaz_egysegar">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="708" />
+              <mxPoint x="443" y="708" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="tartalmaz" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="tartalmaz_mennyiseg">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="708" />
+              <mxPoint x="575.5" y="708" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="tartalmaz" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="tartalmaz_@rendelesID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="660" />
+              <mxPoint x="1060" y="628" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="tartalmaz" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="tartalmaz_@termekID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="660" />
+              <mxPoint x="1060" y="692" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="root" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="termek">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="615" />
+              <mxPoint x="200" y="820" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e26" edge="1" parent="1" source="termek" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="termek_tnev">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="868" />
+              <mxPoint x="440" y="868" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e27" edge="1" parent="1" source="termek" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="termek_leiras">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="868" />
+              <mxPoint x="562" y="868" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e28" edge="1" parent="1" source="termek" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="termek_ar">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="868" />
+              <mxPoint x="684" y="868" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e29" edge="1" parent="1" source="termek" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="termek_raktarondb">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="868" />
+              <mxPoint x="818" y="868" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e30" edge="1" parent="1" source="termek" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="termek_@termekID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="820" />
+              <mxPoint x="1060" y="762" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e31" edge="1" parent="1" source="termek" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="termek_@szallitoID">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" edge="1" parent="1" source="termek" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="termek_@kategoriaID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="820" />
+              <mxPoint x="1060" y="878" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e33" edge="1" parent="1" source="root" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="kategoria">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="615" />
+              <mxPoint x="200" y="990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e34" edge="1" parent="1" source="kategoria" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="kategoria_nev">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="1038" />
+              <mxPoint x="440" y="1038" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e35" edge="1" parent="1" source="kategoria" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="kategoria_leiras">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="1038" />
+              <mxPoint x="562" y="1038" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e36" edge="1" parent="1" source="kategoria" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="kategoria_aktiv">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="1038" />
+              <mxPoint x="684" y="1038" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e37" edge="1" parent="1" source="kategoria" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="kategoria_@kategoriaID">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e38" edge="1" parent="1" source="root" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szallito">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="615" />
+              <mxPoint x="200" y="1140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e39" edge="1" parent="1" source="szallito" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szallito_sznev">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="1188" />
+              <mxPoint x="440" y="1188" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e40" edge="1" parent="1" source="szallito" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szallito_telefonszam">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="1188" />
+              <mxPoint x="578.5" y="1188" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e41" edge="1" parent="1" source="szallito" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szallito_email">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="1188" />
+              <mxPoint x="717" y="1188" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e42" edge="1" parent="1" source="szallito" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szallito_szdij">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="1188" />
+              <mxPoint x="839" y="1188" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e43" edge="1" parent="1" source="szallito" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szallito_szallitasterulete">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="1188" />
+              <mxPoint x="1004.5" y="1188" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e44" edge="1" parent="1" source="szallito" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="szallito_@szallitoID">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e45" edge="1" parent="1" source="vasarlo_cim" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="cim_iranyitoszam">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="806" y="220" />
+              <mxPoint x="618" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e46" edge="1" parent="1" source="vasarlo_cim" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="cim_varos">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="806" y="220" />
+              <mxPoint x="753" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e47" edge="1" parent="1" source="vasarlo_cim" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="cim_utca">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="806" y="220" />
+              <mxPoint x="888" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e48" edge="1" parent="1" source="vasarlo_cim" style="endArrow=none;html=1;strokeColor=#222222;edgeStyle=none;" target="cim_hazszam">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="806" y="220" />
+              <mxPoint x="1023" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk0" edge="1" parent="1" source="rendeles_@vasarloID" style="endArrow=block;endFill=1;dashed=1;html=1;strokeColor=#1F4E9A;strokeWidth=2;edgeStyle=none;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="vasarlo_@vasarloID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1290" y="318" />
+              <mxPoint x="1290" y="90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk1" edge="1" parent="1" source="szamla_@rendelesID" style="endArrow=block;endFill=1;dashed=1;html=1;strokeColor=#1F4E9A;strokeWidth=2;edgeStyle=none;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="rendeles_@rendelesID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1290" y="478" />
+              <mxPoint x="1290" y="382" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk2" edge="1" parent="1" source="tartalmaz_@rendelesID" style="endArrow=block;endFill=1;dashed=1;html=1;strokeColor=#1F4E9A;strokeWidth=2;edgeStyle=none;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="rendeles_@rendelesID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1345" y="628" />
+              <mxPoint x="1345" y="382" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk3" edge="1" parent="1" source="tartalmaz_@termekID" style="endArrow=block;endFill=1;dashed=1;html=1;strokeColor=#1F4E9A;strokeWidth=2;edgeStyle=none;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="termek_@termekID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1290" y="692" />
+              <mxPoint x="1290" y="762" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk4" edge="1" parent="1" source="termek_@kategoriaID" style="endArrow=block;endFill=1;dashed=1;html=1;strokeColor=#1F4E9A;strokeWidth=2;edgeStyle=none;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="kategoria_@kategoriaID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1290" y="878" />
+              <mxPoint x="1290" y="990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk5" edge="1" parent="1" source="termek_@szallitoID" style="endArrow=block;endFill=1;dashed=1;html=1;strokeColor=#1F4E9A;strokeWidth=2;edgeStyle=none;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="szallito_@szallitoID">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1345" y="820" />
+              <mxPoint x="1345" y="1140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
