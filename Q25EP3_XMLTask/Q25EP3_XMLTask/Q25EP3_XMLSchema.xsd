@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Q25EP3 - Webáruház XML dokumentum sémája -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+    <!-- ===================== Saját egyszerű típusok ===================== -->
+
+    <!-- Azonosító típusok: betűjel + sorszám -->
+    <xs:simpleType name="vasarloIDTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="V[0-9]+"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="rendelesIDTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="R[0-9]+"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="szamlaIDTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="SZ[0-9]+"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="termekIDTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="T[0-9]+"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="kategoriaIDTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="K[0-9]+"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="szallitoIDTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="S[0-9]+"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- E-mail cím formátum -->
+    <xs:simpleType name="emailTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Magyar telefonszám: +36 körzetszám és hívószám -->
+    <xs:simpleType name="telefonTipus">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="\+36 [0-9]{1,2} [0-9]{3} [0-9]{3,4}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Négyjegyű irányítószám -->
+    <xs:simpleType name="iranyitoszamTipus">
+        <xs:restriction base="xs:integer">
+            <xs:minInclusive value="1000"/>
+            <xs:maxInclusive value="9999"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Pénzösszeg (Ft): pozitív egész -->
+    <xs:simpleType name="osszegTipus">
+        <xs:restriction base="xs:positiveInteger"/>
+    </xs:simpleType>
+
+    <!-- Felsorolás típusok -->
+    <xs:simpleType name="fizetesModTipus">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Bankkártya"/>
+            <xs:enumeration value="Utánvét"/>
+            <xs:enumeration value="Átutalás"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="szallitasModTipus">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Futárszolgálat"/>
+            <xs:enumeration value="Csomagautomata"/>
+            <xs:enumeration value="Személyes átvétel"/>
+        </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="allapotTipus">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Feldolgozás alatt"/>
+            <xs:enumeration value="Szállítás alatt"/>
+            <xs:enumeration value="Kiszállítva"/>
+            <xs:enumeration value="Törölve"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- ===================== Globális elemek (ref-fel hivatkozva) ===================== -->
+
+    <xs:element name="Nev" type="xs:string"/>
+    <xs:element name="Email" type="emailTipus"/>
+    <xs:element name="Leiras" type="xs:string"/>
+
+    <!-- ===================== Komplex típusok ===================== -->
+
+    <!-- Összetett tulajdonság: Cim -->
+    <xs:complexType name="cimTipus">
+        <xs:sequence>
+            <xs:element name="Iranyitoszam" type="iranyitoszamTipus"/>
+            <xs:element name="Varos" type="xs:string"/>
+            <xs:element name="Utca" type="xs:string"/>
+            <xs:element name="Hazszam" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- Vásárló: a Kedvezmeny többértékű (1..több) -->
+    <xs:complexType name="vasarloTipus">
+        <xs:sequence>
+            <xs:element ref="Nev"/>
+            <xs:element ref="Email"/>
+            <xs:element name="Telefon" type="telefonTipus"/>
+            <xs:element name="Cim" type="cimTipus"/>
+            <xs:element name="Kedvezmeny" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+        <xs:attribute name="vasarloID" type="vasarloIDTipus" use="required"/>
+    </xs:complexType>
+
+    <!-- Rendelés: vasarloID idegen kulcs -->
+    <xs:complexType name="rendelesTipus">
+        <xs:sequence>
+            <xs:element name="Datum" type="xs:date"/>
+            <xs:element name="FizetesModja" type="fizetesModTipus"/>
+            <xs:element name="SzallitasModja" type="szallitasModTipus"/>
+            <xs:element name="Allapot" type="allapotTipus"/>
+        </xs:sequence>
+        <xs:attribute name="rendelesID" type="rendelesIDTipus" use="required"/>
+        <xs:attribute name="vasarloID" type="vasarloIDTipus" use="required"/>
+    </xs:complexType>
+
+    <!-- Számla: rendelesID idegen kulcs (egyedi -> 1:1) -->
+    <xs:complexType name="szamlaTipus">
+        <xs:sequence>
+            <xs:element name="KiallitasDatum" type="xs:date"/>
+            <xs:element name="Vegosszeg" type="osszegTipus"/>
+            <xs:element name="FizetesiHatarido" type="xs:date"/>
+        </xs:sequence>
+        <xs:attribute name="szamlaID" type="szamlaIDTipus" use="required"/>
+        <xs:attribute name="rendelesID" type="rendelesIDTipus" use="required"/>
+    </xs:complexType>
+
+    <!-- Tartalmaz: N:M kapcsoló elem saját tulajdonságokkal -->
+    <xs:complexType name="tartalmazTipus">
+        <xs:sequence>
+            <xs:element name="EgysegAr" type="osszegTipus"/>
+            <xs:element name="Mennyiseg" type="xs:positiveInteger"/>
+        </xs:sequence>
+        <xs:attribute name="rendelesID" type="rendelesIDTipus" use="required"/>
+        <xs:attribute name="termekID" type="termekIDTipus" use="required"/>
+    </xs:complexType>
+
+    <!-- Termék: kategoriaID és szallitoID idegen kulcsok -->
+    <xs:complexType name="termekTipus">
+        <xs:sequence>
+            <xs:element name="TNev" type="xs:string"/>
+            <xs:element ref="Leiras"/>
+            <xs:element name="Ar" type="osszegTipus"/>
+            <xs:element name="RaktaronDB" type="xs:nonNegativeInteger"/>
+        </xs:sequence>
+        <xs:attribute name="termekID" type="termekIDTipus" use="required"/>
+        <xs:attribute name="kategoriaID" type="kategoriaIDTipus" use="required"/>
+        <xs:attribute name="szallitoID" type="szallitoIDTipus" use="required"/>
+    </xs:complexType>
+
+    <!-- Kategória -->
+    <xs:complexType name="kategoriaTipus">
+        <xs:sequence>
+            <xs:element ref="Nev"/>
+            <xs:element ref="Leiras"/>
+            <xs:element name="Aktiv" type="xs:boolean"/>
+        </xs:sequence>
+        <xs:attribute name="kategoriaID" type="kategoriaIDTipus" use="required"/>
+    </xs:complexType>
+
+    <!-- Szállító -->
+    <xs:complexType name="szallitoTipus">
+        <xs:sequence>
+            <xs:element name="SzNev" type="xs:string"/>
+            <xs:element name="Telefonszam" type="telefonTipus"/>
+            <xs:element ref="Email"/>
+            <xs:element name="SzDij" type="osszegTipus"/>
+            <xs:element name="SzallitasTerulete" type="xs:string"/>
+        </xs:sequence>
+        <xs:attribute name="szallitoID" type="szallitoIDTipus" use="required"/>
+    </xs:complexType>
+
+    <!-- ===================== Gyökérelem ===================== -->
+
+    <xs:element name="Q25EP3_Webaruhaz">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Vasarlo" type="vasarloTipus" minOccurs="2" maxOccurs="unbounded"/>
+                <xs:element name="Rendeles" type="rendelesTipus" minOccurs="2" maxOccurs="unbounded"/>
+                <xs:element name="Szamla" type="szamlaTipus" minOccurs="2" maxOccurs="unbounded"/>
+                <xs:element name="Tartalmaz" type="tartalmazTipus" minOccurs="2" maxOccurs="unbounded"/>
+                <xs:element name="Termek" type="termekTipus" minOccurs="2" maxOccurs="unbounded"/>
+                <xs:element name="Kategoria" type="kategoriaTipus" minOccurs="2" maxOccurs="unbounded"/>
+                <xs:element name="Szallito" type="szallitoTipus" minOccurs="2" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+
+        <!-- ===================== Elsődleges kulcsok (PK) ===================== -->
+        <xs:key name="vasarloKulcs">
+            <xs:selector xpath="Vasarlo"/>
+            <xs:field xpath="@vasarloID"/>
+        </xs:key>
+        <xs:key name="rendelesKulcs">
+            <xs:selector xpath="Rendeles"/>
+            <xs:field xpath="@rendelesID"/>
+        </xs:key>
+        <xs:key name="szamlaKulcs">
+            <xs:selector xpath="Szamla"/>
+            <xs:field xpath="@szamlaID"/>
+        </xs:key>
+        <xs:key name="termekKulcs">
+            <xs:selector xpath="Termek"/>
+            <xs:field xpath="@termekID"/>
+        </xs:key>
+        <xs:key name="kategoriaKulcs">
+            <xs:selector xpath="Kategoria"/>
+            <xs:field xpath="@kategoriaID"/>
+        </xs:key>
+        <xs:key name="szallitoKulcs">
+            <xs:selector xpath="Szallito"/>
+            <xs:field xpath="@szallitoID"/>
+        </xs:key>
+
+        <!-- ===================== Idegen kulcsok (FK) ===================== -->
+        <xs:keyref name="rendelesVasarloFK" refer="vasarloKulcs">
+            <xs:selector xpath="Rendeles"/>
+            <xs:field xpath="@vasarloID"/>
+        </xs:keyref>
+        <xs:keyref name="szamlaRendelesFK" refer="rendelesKulcs">
+            <xs:selector xpath="Szamla"/>
+            <xs:field xpath="@rendelesID"/>
+        </xs:keyref>
+        <xs:keyref name="tartalmazRendelesFK" refer="rendelesKulcs">
+            <xs:selector xpath="Tartalmaz"/>
+            <xs:field xpath="@rendelesID"/>
+        </xs:keyref>
+        <xs:keyref name="tartalmazTermekFK" refer="termekKulcs">
+            <xs:selector xpath="Tartalmaz"/>
+            <xs:field xpath="@termekID"/>
+        </xs:keyref>
+        <xs:keyref name="termekKategoriaFK" refer="kategoriaKulcs">
+            <xs:selector xpath="Termek"/>
+            <xs:field xpath="@kategoriaID"/>
+        </xs:keyref>
+        <xs:keyref name="termekSzallitoFK" refer="szallitoKulcs">
+            <xs:selector xpath="Termek"/>
+            <xs:field xpath="@szallitoID"/>
+        </xs:keyref>
+
+        <!-- ===================== Egyediség ===================== -->
+        <!-- 1:1 kapcsolat: egy rendeléshez legfeljebb egy számla -->
+        <xs:unique name="szamlaRendelesEgyedi">
+            <xs:selector xpath="Szamla"/>
+            <xs:field xpath="@rendelesID"/>
+        </xs:unique>
+        <!-- N:M kapcsolat: egy termék egy rendelésben csak egyszer szerepel -->
+        <xs:unique name="tartalmazEgyedi">
+            <xs:selector xpath="Tartalmaz"/>
+            <xs:field xpath="@rendelesID"/>
+            <xs:field xpath="@termekID"/>
+        </xs:unique>
+    </xs:element>
+
+</xs:schema>
