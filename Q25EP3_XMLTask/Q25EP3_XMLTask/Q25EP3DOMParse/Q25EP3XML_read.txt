@@ -1,0 +1,228 @@
+Gyökér elem: Q25EP3_Webaruhaz
+
+Aktuális elem: Vasarlo
+    vasarloID: V1
+    Nev: Kiss Anna
+    Email: kiss.anna@gmail.com
+    Telefon: +36 30 123 4567
+    Cim:
+        Iranyitoszam: 3515
+        Varos: Miskolc
+        Utca: Egyetem út
+        Hazszam: 1
+    Kedvezmeny: TORZSVASARLO10
+    Kedvezmeny: SZULINAP5
+
+Aktuális elem: Vasarlo
+    vasarloID: V2
+    Nev: Nagy Péter
+    Email: nagy.peter@freemail.hu
+    Telefon: +36 20 987 6543
+    Cim:
+        Iranyitoszam: 1052
+        Varos: Budapest
+        Utca: Váci utca
+        Hazszam: 12
+    Kedvezmeny: HIRLEVEL5
+
+Aktuális elem: Vasarlo
+    vasarloID: V3
+    Nev: Tóth Eszter
+    Email: toth.eszter@citromail.hu
+    Telefon: +36 70 555 1234
+    Cim:
+        Iranyitoszam: 3530
+        Varos: Miskolc
+        Utca: Széchenyi István út
+        Hazszam: 45
+    Kedvezmeny: DIAK15
+    Kedvezmeny: HIRLEVEL5
+
+Aktuális elem: Rendeles
+    rendelesID: R1
+    vasarloID: V1
+    Datum: 2026-11-03
+    FizetesModja: Bankkártya
+    SzallitasModja: Futárszolgálat
+    Allapot: Kiszállítva
+
+Aktuális elem: Rendeles
+    rendelesID: R2
+    vasarloID: V2
+    Datum: 2026-11-10
+    FizetesModja: Utánvét
+    SzallitasModja: Csomagautomata
+    Allapot: Feldolgozás alatt
+
+Aktuális elem: Rendeles
+    rendelesID: R3
+    vasarloID: V1
+    Datum: 2026-11-18
+    FizetesModja: Átutalás
+    SzallitasModja: Személyes átvétel
+    Allapot: Kiszállítva
+
+Aktuális elem: Rendeles
+    rendelesID: R4
+    vasarloID: V3
+    Datum: 2026-11-25
+    FizetesModja: Bankkártya
+    SzallitasModja: Futárszolgálat
+    Allapot: Szállítás alatt
+
+Aktuális elem: Szamla
+    rendelesID: R1
+    szamlaID: SZ1
+    KiallitasDatum: 2026-11-03
+    Vegosszeg: 21970
+    FizetesiHatarido: 2026-11-11
+
+Aktuális elem: Szamla
+    rendelesID: R2
+    szamlaID: SZ2
+    KiallitasDatum: 2026-11-10
+    Vegosszeg: 24990
+    FizetesiHatarido: 2026-11-18
+
+Aktuális elem: Szamla
+    rendelesID: R3
+    szamlaID: SZ3
+    KiallitasDatum: 2026-11-18
+    Vegosszeg: 22960
+    FizetesiHatarido: 2026-11-26
+
+Aktuális elem: Szamla
+    rendelesID: R4
+    szamlaID: SZ4
+    KiallitasDatum: 2026-11-25
+    Vegosszeg: 41970
+    FizetesiHatarido: 2026-12-03
+
+Aktuális elem: Tartalmaz
+    rendelesID: R1
+    termekID: T1
+    EgysegAr: 8990
+    Mennyiseg: 1
+
+Aktuális elem: Tartalmaz
+    rendelesID: R1
+    termekID: T3
+    EgysegAr: 6490
+    Mennyiseg: 2
+
+Aktuális elem: Tartalmaz
+    rendelesID: R2
+    termekID: T2
+    EgysegAr: 24990
+    Mennyiseg: 1
+
+Aktuális elem: Tartalmaz
+    rendelesID: R3
+    termekID: T4
+    EgysegAr: 4990
+    Mennyiseg: 3
+
+Aktuális elem: Tartalmaz
+    rendelesID: R3
+    termekID: T5
+    EgysegAr: 7990
+    Mennyiseg: 1
+
+Aktuális elem: Tartalmaz
+    rendelesID: R4
+    termekID: T1
+    EgysegAr: 8990
+    Mennyiseg: 2
+
+Aktuális elem: Tartalmaz
+    rendelesID: R4
+    termekID: T2
+    EgysegAr: 23990
+    Mennyiseg: 1
+
+Aktuális elem: Termek
+    kategoriaID: K1
+    szallitoID: S1
+    termekID: T1
+    TNev: Vezeték nélküli egér
+    Leiras: Ergonomikus, 2,4 GHz-es vezeték nélküli optikai egér
+    Ar: 8990
+    RaktaronDB: 45
+
+Aktuális elem: Termek
+    kategoriaID: K1
+    szallitoID: S1
+    termekID: T2
+    TNev: Bluetooth fejhallgató
+    Leiras: Zajszűrős, 30 órás üzemidejű fejhallgató
+    Ar: 24990
+    RaktaronDB: 12
+
+Aktuális elem: Termek
+    kategoriaID: K2
+    szallitoID: S2
+    termekID: T3
+    TNev: Java programozás
+    Leiras: Tankönyv kezdő és haladó programozóknak
+    Ar: 6490
+    RaktaronDB: 30
+
+Aktuális elem: Termek
+    kategoriaID: K2
+    szallitoID: S3
+    termekID: T4
+    TNev: XML alapok
+    Leiras: Bevezetés az XML, XSD és DOM világába
+    Ar: 4990
+    RaktaronDB: 0
+
+Aktuális elem: Termek
+    kategoriaID: K3
+    szallitoID: S3
+    termekID: T5
+    TNev: Jógaszőnyeg
+    Leiras: Csúszásmentes, 6 mm vastag jógaszőnyeg
+    Ar: 7990
+    RaktaronDB: 20
+
+Aktuális elem: Kategoria
+    kategoriaID: K1
+    Nev: Elektronika
+    Leiras: Számítástechnikai és szórakoztató elektronikai termékek
+    Aktiv: true
+
+Aktuális elem: Kategoria
+    kategoriaID: K2
+    Nev: Könyv
+    Leiras: Szakkönyvek és tankönyvek
+    Aktiv: true
+
+Aktuális elem: Kategoria
+    kategoriaID: K3
+    Nev: Sport
+    Leiras: Sporteszközök és kiegészítők
+    Aktiv: false
+
+Aktuális elem: Szallito
+    szallitoID: S1
+    SzNev: GLS Hungary
+    Telefonszam: +36 29 886 670
+    Email: info@gls-hungary.com
+    SzDij: 1990
+    SzallitasTerulete: Országos
+
+Aktuális elem: Szallito
+    szallitoID: S2
+    SzNev: MPL
+    Telefonszam: +36 1 333 7777
+    Email: ugyfelszolgalat@posta.hu
+    SzDij: 1490
+    SzallitasTerulete: Országos
+
+Aktuális elem: Szallito
+    szallitoID: S3
+    SzNev: Foxpost
+    Telefonszam: +36 1 999 0369
+    Email: info@foxpost.hu
+    SzDij: 990
+    SzallitasTerulete: Csomagautomaták

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Q25EP3_Webaruhaz xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:noNamespaceSchemaLocation="Q25EP3_XMLSchema.xsd">
+
+    <!-- 1. vásárló: két kedvezménnyel (többértékű tulajdonság) -->
+    <Vasarlo vasarloID="V1">
+        <Nev>Kiss Anna</Nev>
+        <Email>kiss.anna@gmail.com</Email>
+        <Telefon>+36 30 123 4567</Telefon>
+        <Cim>
+            <Iranyitoszam>3515</Iranyitoszam>
+            <Varos>Miskolc</Varos>
+            <Utca>Egyetem út</Utca>
+            <Hazszam>1</Hazszam>
+        </Cim>
+        <Kedvezmeny>TORZSVASARLO10</Kedvezmeny>
+        <Kedvezmeny>SZULINAP5</Kedvezmeny>
+    </Vasarlo>
+
+    <!-- 2. vásárló -->
+    <Vasarlo vasarloID="V2">
+        <Nev>Nagy Péter</Nev>
+        <Email>nagy.peter@freemail.hu</Email>
+        <Telefon>+36 20 987 6543</Telefon>
+        <Cim>
+            <Iranyitoszam>1052</Iranyitoszam>
+            <Varos>Budapest</Varos>
+            <Utca>Váci utca</Utca>
+            <Hazszam>12</Hazszam>
+        </Cim>
+        <Kedvezmeny>HIRLEVEL5</Kedvezmeny>
+    </Vasarlo>
+
+    <!-- 3. vásárló -->
+    <Vasarlo vasarloID="V3">
+        <Nev>Tóth Eszter</Nev>
+        <Email>toth.eszter@citromail.hu</Email>
+        <Telefon>+36 70 555 1234</Telefon>
+        <Cim>
+            <Iranyitoszam>3530</Iranyitoszam>
+            <Varos>Miskolc</Varos>
+            <Utca>Széchenyi István út</Utca>
+            <Hazszam>45</Hazszam>
+        </Cim>
+        <Kedvezmeny>DIAK15</Kedvezmeny>
+        <Kedvezmeny>HIRLEVEL5</Kedvezmeny>
+    </Vasarlo>
+
+    <!-- 1. rendelés: V1 vásárlóé -->
+    <Rendeles rendelesID="R1" vasarloID="V1">
+        <Datum>2026-11-03</Datum>
+        <FizetesModja>Bankkártya</FizetesModja>
+        <SzallitasModja>Futárszolgálat</SzallitasModja>
+        <Allapot>Kiszállítva</Allapot>
+    </Rendeles>
+
+    <!-- 2. rendelés: V2 vásárlóé -->
+    <Rendeles rendelesID="R2" vasarloID="V2">
+        <Datum>2026-11-10</Datum>
+        <FizetesModja>Utánvét</FizetesModja>
+        <SzallitasModja>Csomagautomata</SzallitasModja>
+        <Allapot>Feldolgozás alatt</Allapot>
+    </Rendeles>
+
+    <!-- 3. rendelés: ismét V1 vásárlóé -->
+    <Rendeles rendelesID="R3" vasarloID="V1">
+        <Datum>2026-11-18</Datum>
+        <FizetesModja>Átutalás</FizetesModja>
+        <SzallitasModja>Személyes átvétel</SzallitasModja>
+        <Allapot>Kiszállítva</Allapot>
+    </Rendeles>
+
+    <!-- 4. rendelés: V3 vásárlóé -->
+    <Rendeles rendelesID="R4" vasarloID="V3">
+        <Datum>2026-11-25</Datum>
+        <FizetesModja>Bankkártya</FizetesModja>
+        <SzallitasModja>Futárszolgálat</SzallitasModja>
+        <Allapot>Szállítás alatt</Allapot>
+    </Rendeles>
+
+    <!-- 1. számla az R1 rendeléshez -->
+    <Szamla szamlaID="SZ1" rendelesID="R1">
+        <KiallitasDatum>2026-11-03</KiallitasDatum>
+        <Vegosszeg>21970</Vegosszeg>
+        <FizetesiHatarido>2026-11-11</FizetesiHatarido>
+    </Szamla>
+
+    <!-- 2. számla az R2 rendeléshez -->
+    <Szamla szamlaID="SZ2" rendelesID="R2">
+        <KiallitasDatum>2026-11-10</KiallitasDatum>
+        <Vegosszeg>24990</Vegosszeg>
+        <FizetesiHatarido>2026-11-18</FizetesiHatarido>
+    </Szamla>
+
+    <!-- 3. számla az R3 rendeléshez -->
+    <Szamla szamlaID="SZ3" rendelesID="R3">
+        <KiallitasDatum>2026-11-18</KiallitasDatum>
+        <Vegosszeg>22960</Vegosszeg>
+        <FizetesiHatarido>2026-11-26</FizetesiHatarido>
+    </Szamla>
+
+    <!-- 4. számla az R4 rendeléshez -->
+    <Szamla szamlaID="SZ4" rendelesID="R4">
+        <KiallitasDatum>2026-11-25</KiallitasDatum>
+        <Vegosszeg>41970</Vegosszeg>
+        <FizetesiHatarido>2026-12-03</FizetesiHatarido>
+    </Szamla>
+
+    <!-- R1 rendelés tételei -->
+    <Tartalmaz rendelesID="R1" termekID="T1">
+        <EgysegAr>8990</EgysegAr>
+        <Mennyiseg>1</Mennyiseg>
+    </Tartalmaz>
+    <Tartalmaz rendelesID="R1" termekID="T3">
+        <EgysegAr>6490</EgysegAr>
+        <Mennyiseg>2</Mennyiseg>
+    </Tartalmaz>
+
+    <!-- R2 rendelés tétele -->
+    <Tartalmaz rendelesID="R2" termekID="T2">
+        <EgysegAr>24990</EgysegAr>
+        <Mennyiseg>1</Mennyiseg>
+    </Tartalmaz>
+
+    <!-- R3 rendelés tételei -->
+    <Tartalmaz rendelesID="R3" termekID="T4">
+        <EgysegAr>4990</EgysegAr>
+        <Mennyiseg>3</Mennyiseg>
+    </Tartalmaz>
+    <Tartalmaz rendelesID="R3" termekID="T5">
+        <EgysegAr>7990</EgysegAr>
+        <Mennyiseg>1</Mennyiseg>
+    </Tartalmaz>
+
+    <!-- R4 rendelés tételei (a T2 akciós egységáron) -->
+    <Tartalmaz rendelesID="R4" termekID="T1">
+        <EgysegAr>8990</EgysegAr>
+        <Mennyiseg>2</Mennyiseg>
+    </Tartalmaz>
+    <Tartalmaz rendelesID="R4" termekID="T2">
+        <EgysegAr>23990</EgysegAr>
+        <Mennyiseg>1</Mennyiseg>
+    </Tartalmaz>
+
+    <!-- 1. termék -->
+    <Termek termekID="T1" kategoriaID="K1" szallitoID="S1">
+        <TNev>Vezeték nélküli egér</TNev>
+        <Leiras>Ergonomikus, 2,4 GHz-es vezeték nélküli optikai egér</Leiras>
+        <Ar>8990</Ar>
+        <RaktaronDB>45</RaktaronDB>
+    </Termek>
+
+    <!-- 2. termék -->
+    <Termek termekID="T2" kategoriaID="K1" szallitoID="S1">
+        <TNev>Bluetooth fejhallgató</TNev>
+        <Leiras>Zajszűrős, 30 órás üzemidejű fejhallgató</Leiras>
+        <Ar>24990</Ar>
+        <RaktaronDB>12</RaktaronDB>
+    </Termek>
+
+    <!-- 3. termék -->
+    <Termek termekID="T3" kategoriaID="K2" szallitoID="S2">
+        <TNev>Java programozás</TNev>
+        <Leiras>Tankönyv kezdő és haladó programozóknak</Leiras>
+        <Ar>6490</Ar>
+        <RaktaronDB>30</RaktaronDB>
+    </Termek>
+
+    <!-- 4. termék -->
+    <Termek termekID="T4" kategoriaID="K2" szallitoID="S3">
+        <TNev>XML alapok</TNev>
+        <Leiras>Bevezetés az XML, XSD és DOM világába</Leiras>
+        <Ar>4990</Ar>
+        <RaktaronDB>0</RaktaronDB>
+    </Termek>
+
+    <!-- 5. termék -->
+    <Termek termekID="T5" kategoriaID="K3" szallitoID="S3">
+        <TNev>Jógaszőnyeg</TNev>
+        <Leiras>Csúszásmentes, 6 mm vastag jógaszőnyeg</Leiras>
+        <Ar>7990</Ar>
+        <RaktaronDB>20</RaktaronDB>
+    </Termek>
+
+    <!-- 1. kategória -->
+    <Kategoria kategoriaID="K1">
+        <Nev>Elektronika</Nev>
+        <Leiras>Számítástechnikai és szórakoztató elektronikai termékek</Leiras>
+        <Aktiv>true</Aktiv>
+    </Kategoria>
+
+    <!-- 2. kategória -->
+    <Kategoria kategoriaID="K2">
+        <Nev>Könyv</Nev>
+        <Leiras>Szakkönyvek és tankönyvek</Leiras>
+        <Aktiv>true</Aktiv>
+    </Kategoria>
+
+    <!-- 3. kategória -->
+    <Kategoria kategoriaID="K3">
+        <Nev>Sport</Nev>
+        <Leiras>Sporteszközök és kiegészítők</Leiras>
+        <Aktiv>false</Aktiv>
+    </Kategoria>
+
+    <!-- 1. szállító -->
+    <Szallito szallitoID="S1">
+        <SzNev>GLS Hungary</SzNev>
+        <Telefonszam>+36 29 886 670</Telefonszam>
+        <Email>info@gls-hungary.com</Email>
+        <SzDij>1990</SzDij>
+        <SzallitasTerulete>Országos</SzallitasTerulete>
+    </Szallito>
+
+    <!-- 2. szállító -->
+    <Szallito szallitoID="S2">
+        <SzNev>MPL</SzNev>
+        <Telefonszam>+36 1 333 7777</Telefonszam>
+        <Email>ugyfelszolgalat@posta.hu</Email>
+        <SzDij>1490</SzDij>
+        <SzallitasTerulete>Országos</SzallitasTerulete>
+    </Szallito>
+
+    <!-- 3. szállító -->
+    <Szallito szallitoID="S3">
+        <SzNev>Foxpost</SzNev>
+        <Telefonszam>+36 1 999 0369</Telefonszam>
+        <Email>info@foxpost.hu</Email>
+        <SzDij>990</SzDij>
+        <SzallitasTerulete>Csomagautomaták</SzallitasTerulete>
+    </Szallito>
+
+</Q25EP3_Webaruhaz>
